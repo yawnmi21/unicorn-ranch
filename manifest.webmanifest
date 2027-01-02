@@ -1,0 +1,14 @@
+{
+  "name": "白菜王國",
+  "short_name": "白菜王國",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#c9b8f5",
+  "theme_color": "#c9b8f5",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
